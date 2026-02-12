@@ -1,0 +1,13 @@
+static_library("lab1_3") {
+    sources = [
+        "lab1_3.c",
+        "pca9555.c",
+    ]
+
+    include_dirs = [
+        "/.",
+        "//utils/native/lite/include",
+        "//device/hisilicon/hispark_pegasus/sdk_liteos/include",
+        "//base/iot_hardware/peripheral/interfaces/kits",
+    ]
+}

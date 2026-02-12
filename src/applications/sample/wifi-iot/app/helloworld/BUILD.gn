@@ -1,0 +1,8 @@
+static_library("helloworld_demo") {
+    sources = [
+        "helloworld_demo.c",
+    ]
+    include_dirs = [
+        "//base/iot_hardware/peripheral/interfaces/kits",
+    ]
+}

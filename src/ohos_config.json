@@ -1,0 +1,8 @@
+{
+  "root_path": "C:\\HW\\H2\\src",
+  "product": "wifiiot_hispark_pegasus",
+  "product_path": "C:\\HW\\H2\\src\\vendor\\hisilicon\\hispark_pegasus",
+  "board": "hispark_pegasus",
+  "kernel": "liteos_m",
+  "device_path": "C:\\HW\\H2\\src\\device\\hisilicon\\hispark_pegasus\\sdk_liteos"
+}

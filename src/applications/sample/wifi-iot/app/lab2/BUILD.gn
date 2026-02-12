@@ -1,0 +1,15 @@
+static_library("lab2") {
+    sources = [
+        "lab2.c",
+        "wifi_connecter.c",
+    ]
+
+    include_dirs = [
+        "./",
+        "//utils/native/lite/include",
+        "//kernel/liteos_m/kal/cmsis",
+        "//base/iot_hardware/peripheral/interfaces/kits",
+        "//foundation/communication//wifi_lite/interfaces/wifiservice",
+        "//vendor/hisi/hi3861/hi3861/third_party/lwip_sack/include",
+    ]
+}

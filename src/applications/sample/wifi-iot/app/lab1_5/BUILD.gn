@@ -1,0 +1,12 @@
+static_library("lab1_5") {
+    sources = [
+        "lab1_5.c",
+    ]
+
+    include_dirs = [
+        "//utils/native/lite/include",
+        "//device/soc/hisilicon/hi3861v100/sdk_liteos/include/base",
+
+        "device\hisilicon\hispark_pegasus\sdk_liteos\platform\os\Huawei_LiteOS\components\lib\libc\musl\include",
+    ]
+}
